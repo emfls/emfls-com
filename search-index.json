@@ -1,5 +1,15 @@
 [
   {
+    "path": "studio/vocal-booth-comb-filtering-mic-wall-distance/",
+    "title": "Comb Filtering Phase Cancellation: Calculating Reflection Boundaries and Microphone Wall Distance",
+    "category": "studio",
+    "category_label": "Studio Workflow",
+    "reading_minutes": 10,
+    "published_date": "2026-12-01",
+    "summary": "Placing a vocal microphone too close to a drywall boundary in small home studios creates acoustic reflections that arrive milliseconds after the direct sound. The resulting phase interference produces severe comb filtering—hollowing out midrange frequencies and creating boxy, nasal vocal tracks that no amount of equalization can salvage. By calculating acoustic path-length differences and enforcing minimum boundary offsets, engineers maintain vocal clarity.",
+    "description": "Calculate boundary reflection delays, path-length differences, and comb filter frequency notches to eliminate hollow, boxy vocals in small recording spaces."
+  },
+  {
     "path": "studio/cable-management-emi-separation-power-data/",
     "title": "Routing AC Mains, DC Regulators, and High-Speed Signal Cables to Reduce Electromagnetic Interference",
     "category": "studio",

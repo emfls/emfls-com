@@ -5,8 +5,15 @@
     <link>https://www.emfls.com/</link>
     <description>Independent field guides covering photography lighting, editorial design systems, and studio workflow craft.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.emfls.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Comb Filtering Phase Cancellation: Calculating Reflection Boundaries and Microphone Wall Distance</title>
+      <link>https://www.emfls.com/studio/vocal-booth-comb-filtering-mic-wall-distance/</link>
+      <guid isPermaLink="true">https://www.emfls.com/studio/vocal-booth-comb-filtering-mic-wall-distance/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Calculate boundary reflection delays, path-length differences, and comb filter frequency notches to eliminate hollow, boxy vocals in small recording spaces.</description>
+    </item>
     <item>
       <title>Routing AC Mains, DC Regulators, and High-Speed Signal Cables to Reduce Electromagnetic Interference</title>
       <link>https://www.emfls.com/studio/cable-management-emi-separation-power-data/</link>
