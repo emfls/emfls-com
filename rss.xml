@@ -5,8 +5,15 @@
     <link>https://www.emfls.com/</link>
     <description>Independent field guides covering photography lighting, editorial design systems, and studio workflow craft.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.emfls.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Accessible Data Visualization: Designing Charts for Deuteranopia and Protanopia Color Blindness</title>
+      <link>https://www.emfls.com/design/color-blindness-deuteranopia-chart-encoding/</link>
+      <guid isPermaLink="true">https://www.emfls.com/design/color-blindness-deuteranopia-chart-encoding/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Master dual-encoding data visualization for red-green color blindness. Implement WCAG 2.1 luminance contrast, shape differentiation, and colorblind-safe palettes.</description>
+    </item>
     <item>
       <title>Comb Filtering Phase Cancellation: Calculating Reflection Boundaries and Microphone Wall Distance</title>
       <link>https://www.emfls.com/studio/vocal-booth-comb-filtering-mic-wall-distance/</link>
