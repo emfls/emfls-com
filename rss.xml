@@ -5,8 +5,15 @@
     <link>https://www.emfls.com/</link>
     <description>Independent field guides covering photography lighting, editorial design systems, and studio workflow craft.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://www.emfls.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Cross-Polarized Lighting Techniques: Eliminating Specular Glare in Technical and Artwork Photography</title>
+      <link>https://www.emfls.com/lighting/polarized-cross-lighting-glare-control/</link>
+      <guid isPermaLink="true">https://www.emfls.com/lighting/polarized-cross-lighting-glare-control/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Eliminate specular reflections, glass glare, and metallic hot spots using cross-polarization. Calculate Brewster angle offsets, polar filter orientation, and exposure compensation.</description>
+    </item>
     <item>
       <title>Accessible Data Visualization: Designing Charts for Deuteranopia and Protanopia Color Blindness</title>
       <link>https://www.emfls.com/design/color-blindness-deuteranopia-chart-encoding/</link>

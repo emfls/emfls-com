@@ -1,5 +1,15 @@
 [
   {
+    "path": "lighting/polarized-cross-lighting-glare-control/",
+    "title": "Cross-Polarized Lighting Techniques: Eliminating Specular Glare in Technical and Artwork Photography",
+    "category": "lighting",
+    "category_label": "Lighting & Optics",
+    "reading_minutes": 11,
+    "published_date": "2026-12-03",
+    "summary": "Photographing oil paintings, varnished fine art, glossy electronics, and wet biological specimens presents a persistent optical barrier: specular surface reflections wash out underlying pigments and destroy fine texture. Standard diffusers simply enlarge the glare, spreading blinding highlights across the frame. Cross-polarization solves this optical challenge at the wave level. By linearly polarizing studio strobes at a specific orientation and crossing a circular polarizing filter on the camera lens at ninety degrees, photographers completely extinguish specular highlights while capturing rich subsurface diffuse color.",
+    "description": "Eliminate specular reflections, glass glare, and metallic hot spots using cross-polarization. Calculate Brewster angle offsets, polar filter orientation, and exposure compensation."
+  },
+  {
     "path": "design/color-blindness-deuteranopia-chart-encoding/",
     "title": "Accessible Data Visualization: Designing Charts for Deuteranopia and Protanopia Color Blindness",
     "category": "design",
