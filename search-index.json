@@ -1,5 +1,15 @@
 [
   {
+    "path": "studio/room-mode-standing-waves-subwoofer-placement/",
+    "title": "Room Mode Standing Waves: Calculating Axial Eigenmodes and Subwoofer Placement",
+    "category": "studio",
+    "category_label": "Studio Workflow",
+    "reading_minutes": 11,
+    "published_date": "2026-12-04",
+    "summary": "In small rectangular production studios and home control rooms, low-frequency sound waves reflect off rigid parallel boundary walls and fold back upon themselves, creating severe standing wave patterns known as room modes. These acoustic resonances cause massive 20dB bass peaks and deep 30dB phase cancellation nulls that leave mixing engineers fighting deceptive low-end balances. By calculating Rayleigh-Helmholtz axial eigenmodes and positioning subwoofers at one-quarter room width or one-third boundary offsets, audio producers can smooth low-frequency response across the listening position.",
+    "description": "Calculate axial, tangential, and oblique room modes in rectangular studios. Eliminate low-end bass nulls, standing wave boom, and optimize subwoofer positioning."
+  },
+  {
     "path": "lighting/polarized-cross-lighting-glare-control/",
     "title": "Cross-Polarized Lighting Techniques: Eliminating Specular Glare in Technical and Artwork Photography",
     "category": "lighting",
