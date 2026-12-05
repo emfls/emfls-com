@@ -1,5 +1,15 @@
 [
   {
+    "path": "design/kerning-tracking-optical-size-display-headings/",
+    "title": "Display Typography Engineering: Kerning, Tracking, and Optical Size Scaling for Large Headings",
+    "category": "design",
+    "category_label": "Design & Color",
+    "reading_minutes": 11,
+    "published_date": "2026-12-05",
+    "summary": "When modern web interfaces scale editorial typefaces from 16px body copy up to 72px display headlines, text set with default browser spacing frequently appears loose, disjointed, and visually unrefined. Typefaces cut for body text carry generous built-in sidebearings that look like gaping voids when magnified on high-resolution screens. By implementing variable font optical size axes (opsz), dynamic letter-spacing tracking curves in relative em units, and font-feature-settings for contextual kerning pairs, front-end designers achieve crisp editorial typographic balance.",
+    "description": "Master display typography in web design. Calibrate variable font optical sizes (opsz), letter-spacing tracking curves in ems, and optical versus metrics kerning."
+  },
+  {
     "path": "studio/room-mode-standing-waves-subwoofer-placement/",
     "title": "Room Mode Standing Waves: Calculating Axial Eigenmodes and Subwoofer Placement",
     "category": "studio",
